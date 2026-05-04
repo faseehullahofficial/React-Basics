@@ -1,0 +1,74 @@
+.main-groceryproducts-div {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.main-groceryproducts-div h1 {
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+.product-list {
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  width: 250px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.products-image {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+
+}
+
+.product-card h2 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.product-card p {
+  margin: 5px;
+  color: #555;
+}
+
+.product-card button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background-color: #033367;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.product-card button:hover {
+  background-color: #0056b3;
+}
